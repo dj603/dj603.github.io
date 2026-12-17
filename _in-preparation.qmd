@@ -18,4 +18,3 @@
 -->
 
 - $L^p$ regularity of the Szegö projection on generalized Hartogs triangles
-- The twisted Kohn–Morrey–Hörmander formula on the Hartogs triangle
